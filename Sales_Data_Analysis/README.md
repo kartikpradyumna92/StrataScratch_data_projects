@@ -4,7 +4,7 @@ This project is about analyzing the sales data of a store using python. Question
 
 The data is stored in a csv file and the analysis is done using pandas, numpy, matplotlib, seaborn, statsmodels.
 
-Date: Weekly sales data stored in a csv file in the datasets folder.
+Data: Weekly sales data stored in a csv file in the datasets folder.
 <br>images folder contains the images of the analysis. It shows the trends and relationships between the variables.
 sales_data_analysis.ipynb is the jupyter notebook that contains the analysis.
 
